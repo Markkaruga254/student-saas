@@ -1,0 +1,8 @@
+{
+  "name": "SchoolRide — Better School Journeys Together",
+  "description": "A community-first school mobility platform connecting families, schools, and transport providers across coastal Kenya and beyond.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
