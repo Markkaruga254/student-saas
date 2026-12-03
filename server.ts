@@ -32,7 +32,7 @@ function getSupabaseConfig(): { url: string; secretKey: string } | null {
   return { url, secretKey };
 }
 
-function supabaseHeaders(secretKey: string): HeadersInit {
+function supabaseHeaders(secretKey: string): Record<string, string> {
   return {
     apikey: secretKey,
     Authorization: `Bearer ${secretKey}`,
